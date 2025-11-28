@@ -1,6 +1,11 @@
 # Plutus Labs SDE Intern Assignment - MoonEX DEX Platform
 
 A modern, responsive web application built with Next.js, TypeScript, and Tailwind CSS, implementing a complete DEX (Decentralized Exchange) platform design from Figma. This project demonstrates pixel-perfect UI implementation, API integration, and best practices for building scalable React applications.
+<img width="1919" height="974" alt="image" src="https://github.com/user-attachments/assets/fe1ddb83-c8f4-4523-8ea2-313069d5ec0a" />
+
+
+[🔗 View Live Demo](https://plutus-labs-assignment-kgt01r85m-barnalixds-projects.vercel.app/)
+
 
 ## Features
 
